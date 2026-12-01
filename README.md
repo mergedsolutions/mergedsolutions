@@ -205,6 +205,13 @@ New logo and a visual redesign of the website of ATM, the monthly on military te
 
 </td>
 </tr>
+<tr>
+<td colspan="3" align="center">
+
+**More of our work on [merged.sk](https://merged.sk)**
+
+</td>
+</tr>
 </table>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -284,7 +291,8 @@ We use AI every day. We don't ship what it produces unchecked. A site from MERGE
 
 Have an idea, a product or a site that should finally work? Write to us. You will get an answer from the people who would build it.
 
-<table width="100%">
+<div align="center">
+<table align="center">
 <tr>
 <td width="25%" align="center" valign="top">
 
@@ -316,6 +324,7 @@ Have an idea, a product or a site that should finally work? Write to us. You wil
 </td>
 </tr>
 </table>
+</div>
 
 <br />
 

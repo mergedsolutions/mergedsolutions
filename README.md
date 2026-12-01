@@ -95,8 +95,6 @@ One studio, a family of brands. Each one is a real product we build and use ours
 
 A security check for websites and apps. With the owner's written consent, an AI agent pipeline goes through the site like an attacker and you get a private report: what we found, how serious it is and how to fix it.
 
-[mergedprobe.sk](https://mergedprobe.sk)
-
 </td>
 <td width="50%" valign="top">
 
@@ -106,6 +104,16 @@ A security check for websites and apps. With the owner's written consent, an AI 
 **Forged once. Shipped everywhere.**
 
 Our catalogue of reusable UI components, colours, fonts and design patterns, with live previews and copyable source, so people and AI agents reuse proven work instead of rebuilding it.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+[mergedprobe.sk](https://mergedprobe.sk)
+
+</td>
+<td width="50%" valign="top">
 
 [mergedfoundry.sk](https://mergedfoundry.sk)
 
@@ -121,8 +129,6 @@ Our catalogue of reusable UI components, colours, fonts and design patterns, wit
 
 Data and analytics: dashboards, reports and analyses that turn numbers into decisions.
 
-[mergedlens.sk](https://mergedlens.sk)
-
 </td>
 <td width="50%" valign="top">
 
@@ -132,6 +138,16 @@ Data and analytics: dashboards, reports and analyses that turn numbers into deci
 **Write it once. Find it forever.**
 
 The knowledge base behind every project: rules, decisions, specs and logs that both people and AI agents read before they touch code.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+[mergedlens.sk](https://mergedlens.sk)
+
+</td>
+<td width="50%" valign="top">
 
 Internal tool
 
@@ -154,8 +170,6 @@ Real clients, real sites. Every card carries the colours, type and logo of the p
 ### **VÝZDOBA JANKA**
 Website for a decorator of weddings, christenings and celebrations, with a portfolio of her work and a contact form.
 
-[vyzdobajanka.sk](https://vyzdobajanka.sk) · live
-
 </td>
 <td width="33%" valign="top">
 
@@ -164,8 +178,6 @@ Website for a decorator of weddings, christenings and celebrations, with a portf
 ### **DOVES BARBERS**
 Website for a barber shop in Považská Bystrica that sends visitors straight to online booking.
 
-[dovesbarbers.sk](https://dovesbarbers.sk) · live
-
 </td>
 <td width="33%" valign="top">
 
@@ -173,6 +185,21 @@ Website for a barber shop in Považská Bystrica that sends visitors straight to
 
 ### **ATM MAGAZINE**
 New logo and a visual redesign of the website of ATM, the monthly on military technology published by Magnet Press Slovakia.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+[vyzdobajanka.sk](https://vyzdobajanka.sk) · live
+
+</td>
+<td width="33%" valign="top">
+
+[dovesbarbers.sk](https://dovesbarbers.sk) · live
+
+</td>
+<td width="33%" valign="top">
 
 [atmonline.cz](https://atmonline.cz) · live
 

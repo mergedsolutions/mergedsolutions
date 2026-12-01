@@ -95,7 +95,7 @@ One studio, a family of brands. Each one is a real product we build and use ours
 
 A security check for websites and apps. With the owner's written consent, an AI agent pipeline goes through the site like an attacker and you get a private report: what we found, how serious it is and how to fix it.
 
-[mergedsolutions/merged.probe](https://github.com/mergedsolutions/merged.probe)
+[mergedprobe.sk](https://mergedprobe.sk)
 
 </td>
 <td width="50%" valign="top">
@@ -107,7 +107,7 @@ A security check for websites and apps. With the owner's written consent, an AI 
 
 Our catalogue of reusable UI components, colours, fonts and design patterns, with live previews and copyable source, so people and AI agents reuse proven work instead of rebuilding it.
 
-[mergedsolutions/merged.foundry](https://github.com/mergedsolutions/merged.foundry)
+[mergedfoundry.sk](https://mergedfoundry.sk)
 
 </td>
 </tr>
@@ -121,7 +121,7 @@ Our catalogue of reusable UI components, colours, fonts and design patterns, wit
 
 Data and analytics: dashboards, reports and analyses that turn numbers into decisions.
 
-[mergedsolutions/merged.lens](https://github.com/mergedsolutions/merged.lens)
+[mergedlens.sk](https://mergedlens.sk)
 
 </td>
 <td width="50%" valign="top">
@@ -133,7 +133,7 @@ Data and analytics: dashboards, reports and analyses that turn numbers into deci
 
 The knowledge base behind every project: rules, decisions, specs and logs that both people and AI agents read before they touch code.
 
-[mergedsolutions/merged.vault](https://github.com/mergedsolutions/merged.vault)
+Internal tool
 
 </td>
 </tr>

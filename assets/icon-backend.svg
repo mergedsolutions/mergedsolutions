@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" style="display: inline-block; flex-shrink: 0">
+  <defs><linearGradient id="_517-0__ehswip0" gradientUnits="userSpaceOnUse" x1="64" y1="64" x2="448" y2="448"><stop offset="0" stop-color="#FFC107"/><stop offset=".45" stop-color="#FF9500"/><stop offset="1" stop-color="#FF6200"/></linearGradient></defs>
+  <rect x="80" y="40" width="352" height="96" rx="32" fill="url(#_517-0__ehswip0)" />
+  <rect x="80" y="156" width="352" height="96" rx="32" fill="url(#_517-0__ehswip0)" />
+  <rect x="80" y="272" width="352" height="96" rx="32" fill="url(#_517-0__ehswip0)" />
+  <rect x="124" y="79" width="136" height="18" rx="9" fill="#0A0A0A" />
+  <rect x="124" y="195" width="136" height="18" rx="9" fill="#0A0A0A" />
+  <rect x="124" y="311" width="136" height="18" rx="9" fill="#0A0A0A" />
+  <circle cx="376" cy="88" r="16" fill="#0A0A0A" />
+  <circle cx="376" cy="204" r="16" fill="#0A0A0A" />
+  <circle cx="376" cy="320" r="16" fill="#0A0A0A" />
+  <path d="M256 368v52M76 440h360" fill="none" stroke="url(#_517-0__ehswip0)" stroke-width="20" stroke-linecap="round" />
+  <rect x="214" y="412" width="84" height="56" rx="20" fill="url(#_517-0__ehswip0)" />
+  <circle cx="68" cy="440" r="24" fill="url(#_517-0__ehswip0)" />
+  <circle cx="444" cy="440" r="24" fill="url(#_517-0__ehswip0)" />
+</svg>

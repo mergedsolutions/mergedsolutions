@@ -244,7 +244,7 @@ AI, LLMs and agents. The one who turns language models into working parts of a p
 
 We pick the stack for the product, not for the trend. This is what most of our work runs on.
 
-`TypeScript` `React` `Vite` `React Router` `Tailwind CSS 4` `three.js` `Supabase` `Firebase` `Vercel` `Cloudflare Pages` `Vitest` `Node.js` `Claude & LLM agents` `Paper` `Obsidian`
+<img src="./assets/stack.png" alt="Frontend: TypeScript, React, Vite, React Router, Tailwind CSS 4, three.js. Backend and data: Supabase, Firebase, Node.js, PostgreSQL. Hosting and tooling: Vercel, Cloudflare Pages, GitHub, Vitest, npm. AI and design: Claude and LLM agents, Paper, Obsidian." width="100%" />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -281,8 +281,38 @@ We use AI every day. We don't ship what it produces unchecked. A site from MERGE
 
 Have an idea, a product or a site that should finally work? Write to us. You will get an answer from the people who would build it.
 
-**STUDIO** [info@merged.sk](mailto:info@merged.sk) · [merged.sk](https://merged.sk)
-**PROBE** [info@mergedprobe.sk](mailto:info@mergedprobe.sk) &nbsp; **FOUNDRY** [info@mergedfoundry.sk](mailto:info@mergedfoundry.sk) &nbsp; **LENS** [info@mergedlens.sk](mailto:info@mergedlens.sk)
+<table>
+<tr>
+<td width="25%" align="center" valign="top">
+
+**STUDIO**<br />
+[info@merged.sk](mailto:info@merged.sk)<br />
+[merged.sk](https://merged.sk)
+
+</td>
+<td width="25%" align="center" valign="top">
+
+**PROBE**<br />
+[info@mergedprobe.sk](mailto:info@mergedprobe.sk)<br />
+[mergedprobe.sk](https://mergedprobe.sk)
+
+</td>
+<td width="25%" align="center" valign="top">
+
+**FOUNDRY**<br />
+[info@mergedfoundry.sk](mailto:info@mergedfoundry.sk)<br />
+[mergedfoundry.sk](https://mergedfoundry.sk)
+
+</td>
+<td width="25%" align="center" valign="top">
+
+**LENS**<br />
+[info@mergedlens.sk](mailto:info@mergedlens.sk)<br />
+[mergedlens.sk](https://mergedlens.sk)
+
+</td>
+</tr>
+</table>
 
 <br />
 

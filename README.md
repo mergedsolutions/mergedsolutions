@@ -213,7 +213,10 @@ New logo and a visual redesign of the website of ATM, the monthly on military te
 
 ## **WHO WE ARE**
 
-<img src="./assets/merged-logo.png" alt="merged" width="360" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/merged-logo-dark.png" />
+  <img src="./assets/merged-logo-light.png" alt="merged" width="360" />
+</picture>
 
 <br /><br />
 
@@ -281,7 +284,7 @@ We use AI every day. We don't ship what it produces unchecked. A site from MERGE
 
 Have an idea, a product or a site that should finally work? Write to us. You will get an answer from the people who would build it.
 
-<table>
+<table width="100%">
 <tr>
 <td width="25%" align="center" valign="top">
 

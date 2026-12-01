@@ -152,7 +152,7 @@ Real clients, real sites. Every card carries the colours, type and logo of the p
 <img src="./assets/work-vyzdoba-janka.jpg" alt="Výzdoba Janka - wedding, christening and celebration decorations" width="100%" />
 
 ### **VÝZDOBA JANKA**
-Website for a decorator: portfolio, every page prerendered with its own share image and structured data. Lighthouse 100 for accessibility, best practices and SEO.
+Website for a decorator of weddings, christenings and celebrations, with a portfolio of her work and a contact form.
 
 [vyzdobajanka.sk](https://vyzdobajanka.sk) · live
 
@@ -174,7 +174,7 @@ Website for a barber shop in Považská Bystrica that sends visitors straight to
 ### **ATM MAGAZINE**
 New logo and a visual redesign of the website of ATM, the monthly on military technology published by Magnet Press Slovakia.
 
-Brand and web design · in progress
+[atmonline.cz](https://atmonline.cz) · live
 
 </td>
 </tr>
